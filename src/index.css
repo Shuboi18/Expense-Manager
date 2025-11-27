@@ -1,0 +1,35 @@
+.Heading {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    height: 15%;
+}
+.NavBar > ul {
+    list-style-type: none;
+    display: flex;
+}
+.NavBar > ul > li {
+    margin: 10px;
+    padding: 10px;
+}
+
+img {
+    width: 100px;
+    height: auto;
+}
+
+.Body-container {
+    border: 1px solid black;
+    height: 70%;
+}
+
+.Card-struct {
+    height: 250px;
+    width: 200px;
+    padding: 5px;
+    display: flex;
+}
+
+.Card-container {
+    display: flex;
+}
